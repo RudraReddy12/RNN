@@ -168,11 +168,3 @@ Input → Hidden State → Output
 The hidden state stores previous information and passes it to the next step.
 
 ---
-
-
-
-
-
-Developed by **Your Name**
-
-GitHub: https://github.com/your-username
